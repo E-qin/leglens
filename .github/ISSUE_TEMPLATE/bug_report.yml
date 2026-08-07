@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible LegLens problem without exposing private media
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not upload real-person media unless you own it and have explicit consent. Prefer synthetic examples or numerical diagnostics.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, version, operating system, and device
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Image
+        - Video Beta
+        - Build or setup
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Minimal steps, observed result, and expected result
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included media or personal data that I am not authorized to share.
+          required: true
